@@ -16,7 +16,7 @@
     "@angular/core": "^22.0.1",
     "@angular/forms": "^22.3.3",
     "@angular/platform-browser": "^22.1.0",
-    "@angular/platform-browser-dynamic": "^22.2.3",
+    "@angular/platform-browser-dynamic": "^22.3.4",
     "@angular/router": "^22.1.0",
     "@auth0/angular-jwt": "^5.2.0",
     "@popperjs/core": "^2.11.7",
